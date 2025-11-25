@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "341999604898",
+    "project_id": "pbo14-9e1d1",
+    "storage_bucket": "pbo14-9e1d1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:341999604898:android:aa4a71419f631f3ab873fb",
+        "android_client_info": {
+          "package_name": "com.example.tugas_pbo_async_await"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA20P8FgcOmQuW4XQDoYMpQbNElPGhmgbM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
